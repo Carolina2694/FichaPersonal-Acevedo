@@ -1,0 +1,227 @@
+/* ESTILOS GENERALES */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #fff7ed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Quicksand', sans-serif;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* TARJETA PERSONAL */
+.card {
+    background: #f8e1e7;
+    width: 950px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 26px rgba(0,0,0,0.12);
+    text-align: center;
+    border: 2px solid #b4846c;
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #a0522d;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    color: #5c4037;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* INFORMACIÓN PERSONAL*/
+.info {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    column-gap: 40px;
+    row-gap: 10px;
+    justify-content: center;
+    text-align: left;
+    margin-top: 14px;
+    color: #5c4037;
+    font-size: 15px;
+}
+
+.info p {
+    margin: 6px 0 12px;
+}
+
+.label {
+    font-weight: 600;
+    color: #a0522d;
+}
+
+/* TARJETAS DE TRABAJOS */
+.link-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    text-align: center;
+}
+
+.link-card {
+    background: #fff7ed;
+    padding: 1.5rem 1rem;
+    border-radius: 16px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(160,82,45,0.06);
+    border: 1px solid #f3e5d8;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.link-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.link-thumb {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid rgba(160,82,45,0.12);
+    flex-shrink: 0;
+}
+
+.link-text h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #a0522d;
+}
+
+.link-text p {
+    margin: 0;
+    font-size: 13px;
+    color: #7a5b52;
+}
+
+/* LINKS INTERNOS (Página / Repositorio / Documentación) */
+.extra-links {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.extra-links a {
+    text-decoration: none;
+    color: #5c4037;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 4px 0;
+}
+
+.extra-links a:hover {
+    color: #a0522d;
+    text-decoration: underline;
+}
+
+/* BOTÓN DE TEMA (MODO OSCURO) */
+.theme-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #5c4037;
+    transition: transform 0.2s ease;
+}
+
+.theme-btn:hover {
+    transform: scale(1.2);
+}
+
+/* FOOTER */
+footer {
+    margin-top: 18px;
+    color: #6b4f48;
+}
+
+/* MODO OSCURO */
+body.dark {
+    background: #1b1b1b;
+}
+
+body.dark .card {
+    background: #2a2a2a;
+    border-color: #444;
+}
+
+body.dark h1 {
+    color: #ffffff;
+}
+
+body.dark .info {
+    color: #dddddd;
+}
+
+body.dark .label {
+    color: #ffb995;
+}
+
+body.dark .link-card {
+    background: #333;
+    border-color: #555;
+}
+
+body.dark .link-card h3 {
+    color: #ffb995;
+}
+
+body.dark .link-card p {
+    color: #d8c2b8;
+}
+
+body.dark .extra-links a {
+    color: #e9c3b0;
+}
+
+body.dark footer {
+    color: #c4b7b1;
+}
+
+body.dark .theme-btn {
+    color: #ffffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 980px) {
+    .card { width: 92%; }
+}
+
+@media (max-width: 880px) {
+    .link-card { flex: 1 1 calc(50% - 8px); }
+}
+
+@media (max-width: 520px) {
+    .link-card { flex: 1 1 100%; }
+    .card img { width: 120px; height: 120px; }
+    h1 { font-size: 26px; }
+    .info { font-size: 14px; }
+}
